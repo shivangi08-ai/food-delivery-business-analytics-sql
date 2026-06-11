@@ -17,8 +17,6 @@
 | **Stakeholders** | CEO · CFO · CRM Lead · Growth Team · Business Development |
 
 > 📸 **Screenshot 1 — Cohort Retention Output**
-> *(Add cohort table screenshot here — shows Month-0 through Month-3 retention % per acquisition cohort)*
->
 > ![Cohort Retention Output](screenshots/cohort_retention.png)
 
 ---
@@ -77,8 +75,6 @@ I documented it directly in the SQL rather than hiding it:
 The architecture is production-ready. The logic is correct. Recognizing the difference between a bad query and a dataset limitation is part of the analyst's job.
 
 > 📸 **Screenshot 2 — RFM Segmentation Output**
-> *(Add RFM segment summary screenshot here — shows segment name, avg spend, avg orders, avg recency days)*
->
 > ![RFM Segmentation Output](screenshots/rfm_segmentation.png)
 
 ---
@@ -102,8 +98,6 @@ The architecture is production-ready. The logic is correct. Recognizing the diff
 | 13 | Churn risk list — who's gone quiet and is worth winning back? | Date arithmetic + tiered risk classification |
 
 > 📸 **Screenshot 3 — Churn Risk Output**
-> *(Add churn risk table screenshot here — shows customer code, last order date, days since last order, total spend, risk tier)*
->
 > ![Churn Risk Output](screenshots/churn_risk.png)
 
 ---
