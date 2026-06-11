@@ -19,7 +19,7 @@
 > 📸 **Screenshot 1 — Cohort Retention Output**
 > *(Add cohort table screenshot here — shows Month-0 through Month-3 retention % per acquisition cohort)*
 >
-> ![Cohort Retention Output](Screenshots/cohort_retention.png)
+> ![Cohort Retention Output](screenshots/cohort_retention.png)
 
 ---
 
@@ -79,7 +79,7 @@ The architecture is production-ready. The logic is correct. Recognizing the diff
 > 📸 **Screenshot 2 — RFM Segmentation Output**
 > *(Add RFM segment summary screenshot here — shows segment name, avg spend, avg orders, avg recency days)*
 >
-> ![RFM Segmentation Output](Screenshots/rfm_segmentation.png)
+> ![RFM Segmentation Output](screenshots/rfm_segmentation.png)
 
 ---
 
@@ -104,7 +104,7 @@ The architecture is production-ready. The logic is correct. Recognizing the diff
 > 📸 **Screenshot 3 — Churn Risk Output**
 > *(Add churn risk table screenshot here — shows customer code, last order date, days since last order, total spend, risk tier)*
 >
-> ![Churn Risk Output](Screenshots/churn_risk.png)
+> ![Churn Risk Output](screenshots/churn_risk.png)
 
 ---
 
